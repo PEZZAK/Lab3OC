@@ -87,7 +87,7 @@ munmap(addr, (UIntPtr)(ulong)size);                                     // ос�
 | После повторной записи | 18494,6 | 293,5 | 16 | 0,99 |
 | После освобождения | 18238,6 | 37,5 | 11 | — |
 
-<img width="618" height="177" alt="image" src="https://github.com/user-attachments/assets/d815713a-f76c-4265-878e-876fcfaae250" />
+<img width="702" height="410" alt="image" src="https://github.com/user-attachments/assets/204c2b2a-dcf8-465f-8ffe-af945c37c27e" />
 
 В пересчёте на одну страницу: первое чтение около 0,65 мкс, первая запись около 3,5 мкс, повторная запись около 15 нс.
 
@@ -157,6 +157,8 @@ static long SumCols(int[] arr, int n)
 | По строкам | 32,7 |
 | По столбцам | 892,6 |
 | Во сколько раз медленнее | 27,3 |
+
+<img width="582" height="264" alt="image" src="https://github.com/user-attachments/assets/1674da99-b523-4958-a11d-e609bd784837" />
 
 На один элемент это около 0,49 нс при обходе по строкам и около 13,3 нс при обходе по столбцам (всего 67 108 864 элемента).
 
