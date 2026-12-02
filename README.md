@@ -35,6 +35,9 @@
 | Размер страницы (`getconf PAGESIZE`) | 4096 байт |
 | Transparent Huge Pages | `always [madvise] never` (режим madvise) |
 
+<img width="817" height="242" alt="image" src="https://github.com/user-attachments/assets/09738f56-9be5-4ff3-966f-e64a15d68e2c" />
+
+
 ## Сборка и запуск
 
 Нужен Linux (или WSL2) и .NET SDK. Работать лучше в домашней папке Linux, а не в `/mnt/c/...`.
